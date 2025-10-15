@@ -13,7 +13,7 @@ See also:
 - Full client redesign for MSF context including reworked form flow, validation, visual design and output page.
 
 
-## [v0.0] - 2025-09-13 10:30 (Fork from BSPED DKA Calculator repo)
+## [v0.0](https://github.com/dan-leach/msf-diabetes/commit/b943d548cfbdac89ff91194d2f04c957c8c2ee6d) - 2025-09-13 10:30 (Fork from BSPED DKA Calculator repo)
 
 ### Added
 
