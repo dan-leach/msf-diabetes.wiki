@@ -2,7 +2,7 @@ All notable changes to the MSF Diabetes Calculator client codebase will be docum
 
 See also:
 
-- [API changelog](https://github.com/dan-leach/msf-diabets-api/wiki/Changelog)
+- [API changelog](https://github.com/dan-leach/msf-diabetes-api/wiki/Changelog)
 
 # Pre-release versions
 
