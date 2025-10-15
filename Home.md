@@ -4,6 +4,8 @@ A web application for calculating treatment parameters for the management of pae
 
 All patient identifiable data is processed on the client device. Only anonymised data is transmitted to the server. See the [privacy policy](https://msf.dka-calculator.co.uk/privacy-policy).
 
+This client is designed to be used with MSF Diabetes Calculator API, see repository https://github.com/dan-leach/msf-diabetes-api.
+
 See updates to this repo in the [changelog](https://github.com/dan-leach/msf-diabetes/wiki/Changelog).
 
 ## Client application
