@@ -6,7 +6,14 @@ See also:
 
 # Pre-release versions
 
-## [v0.0] - 2025-09-13 10:30
+## [v0.1] - 2025-10-15 11:00
+
+### Changed
+
+- Full client redesign for MSF context including reworked form flow, validation, visual design and output page.
+
+
+## [v0.0] - 2025-09-13 10:30 (Fork from BSPED DKA Calculator repo)
 
 ### Added
 
