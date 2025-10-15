@@ -6,7 +6,7 @@ See also:
 
 # Pre-release versions
 
-## [v0.1] - 2025-10-15 11:00
+## [v0.1](https://github.com/dan-leach/msf-diabetes/pull/1) - 2025-10-15 11:00
 
 ### Changed
 
