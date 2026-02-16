@@ -41,7 +41,7 @@ Data is only transmitted to the API at the final step, after all validation chec
 
 ## API
 
-The API is served from https://api.msf.dka-calculator.co.uk/ and is maintained in a separate repository: [https://github.com/dan-leach/msf-diabetes-api]. The API is responsible for:
+The API is served from https://api.msf.dka-calculator.co.uk/ and is maintained in a separate repository: https://github.com/dan-leach/msf-diabetes-api. The API is responsible for:
 
 * Validating and performing calculations on input variables
 * Generating unique episode IDs
