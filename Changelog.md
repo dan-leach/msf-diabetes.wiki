@@ -4,7 +4,9 @@ See also:
 
 - [API changelog](https://github.com/dan-leach/msf-diabetes-api/wiki/Changelog)
 
-# Pre-release versions
+## [v1.0](https://github.com/dan-leach/msf-diabetes/pull/3) - 2026-07-06 14:00
+
+- Version deployed for pilot in Aweil. Full rebuild with updated MSF guidance logic, offline capability, new resources and documentation.
 
 ## [v0.1](https://github.com/dan-leach/msf-diabetes/pull/1) - 2025-10-15 11:00
 
