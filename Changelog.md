@@ -4,6 +4,12 @@ See also:
 
 - [API changelog](https://github.com/dan-leach/msf-diabetes-api/wiki/Changelog)
 
+## [v1.1](https://github.com/dan-leach/msf-diabetes/pull/4) - 2026-07-13 17:20
+
+### Changed
+- Upper age limit on prescription chart corrected from 18 to 16
+- Added "Failed load" to network failure pattern recognition to ensure fallback offline calculator triggered appropriately for Safari
+
 ## [v1.0](https://github.com/dan-leach/msf-diabetes/pull/3) - 2026-07-06 14:00
 
 - Version deployed for pilot in Aweil. Full rebuild with updated MSF guidance logic, offline capability, new resources and documentation.
