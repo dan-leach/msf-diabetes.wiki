@@ -4,6 +4,11 @@ See also:
 
 - [API changelog](https://github.com/dan-leach/msf-diabetes-api/wiki/Changelog)
 
+## [v1.2](https://github.com/dan-leach/msf-diabetes/pull/5) - 2026-07-22 15:55
+
+### Added
+- Local storage cache of config file as attempted fix for iPhone
+
 ## [v1.1](https://github.com/dan-leach/msf-diabetes/pull/4) - 2026-07-13 17:20
 
 ### Changed
